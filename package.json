@@ -1,0 +1,16 @@
+{
+  "name": "rewarded-cliff-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds where offerwall (rewarded) user acquisition cohorts stop beating normal paid traffic, adjusts ROAS goals to each network's revenue curve, ranks publishers and writes a brief per network.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node scripts/demo.js",
+    "check:llm-imports": "node scripts/check-llm-imports.js",
+    "leak-scan": "bash scripts/leak-scan.sh"
+  }
+}
